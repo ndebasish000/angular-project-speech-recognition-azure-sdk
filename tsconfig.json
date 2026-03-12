@@ -1,0 +1,70 @@
+/* To learn more about Typescript configuration file: https://www.typescriptlang.org/docs/handbook/tsconfig-json.html. */
+/* To learn more about Angular compiler options: https://angular.dev/reference/configs/angular-compiler-options. */
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "baseUrl": "./",
+    "strict": true,
+    "noImplicitOverride": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "ES2022",
+    "module": "preserve",
+    "paths": {
+      "crypto": [
+        "src/empty.ts"
+      ],
+      "fs": [
+        "src/empty.ts"
+      ],
+      "os": [
+        "src/empty.ts"
+      ],
+      "path": [
+        "src/empty.ts"
+      ],
+      "url": [
+        "src/empty.ts"
+      ],
+      "events": [
+        "src/empty.ts"
+      ],
+      "util": [
+        "src/empty.ts"
+      ],
+      "assert": [
+        "src/empty.ts"
+      ],
+      "net": [
+        "src/empty.ts"
+      ],
+      "tls": [
+        "src/empty.ts"
+      ],
+      "https-proxy-agent": [
+        "src/empty.ts"
+      ]
+    }
+  },
+  "angularCompilerOptions": {
+    "enableI18nLegacyMessageIdFormat": false,
+    "strictInjectionParameters": true,
+    "strictInputAccessModifiers": true,
+    "typeCheckHostBindings": true,
+    "strictTemplates": true
+  },
+  "files": [],
+  "references": [
+    {
+      "path": "./tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.spec.json"
+    }
+  ]
+}
